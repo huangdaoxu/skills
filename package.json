@@ -1,0 +1,15 @@
+{
+  "name": "huangdaoxu-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Agent Skills repository for huangdaoxu, installable via `npx skills add huangdaoxu/skills`.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "new-skill": "node scripts/new-skill.mjs",
+    "validate": "node scripts/validate-skills.mjs",
+    "list-skills": "node scripts/validate-skills.mjs --list"
+  }
+}
