@@ -4,3 +4,6 @@ node_modules/
 *.skill
 .env
 .env.*
+
+# Local research notes and build working files (contain machine-specific paths)
+research/

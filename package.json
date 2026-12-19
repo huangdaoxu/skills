@@ -10,6 +10,7 @@
   "scripts": {
     "new-skill": "node scripts/new-skill.mjs",
     "validate": "node scripts/validate-skills.mjs",
+    "check-opc": "node scripts/check-opc.mjs",
     "list-skills": "node scripts/validate-skills.mjs --list"
   }
 }
