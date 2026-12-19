@@ -19,3 +19,6 @@ jobs:
 
       - name: Validate all skills
         run: npm run validate
+
+      - name: Check the opc-* suite conventions
+        run: npm run check-opc

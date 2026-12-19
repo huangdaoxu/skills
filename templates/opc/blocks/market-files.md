@@ -1,0 +1,1 @@
+This skill has market files: `cn-*.md` for mainland China, `global-*.md` for overseas. When the market matters, read the matching one. Everything in them is a dated lead: verify any number, deadline or requirement at the linked official page before quoting it, and say so when you could not.
